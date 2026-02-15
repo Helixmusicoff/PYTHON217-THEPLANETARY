@@ -1,0 +1,2 @@
+def ahgag():
+    print("Стрелять")
